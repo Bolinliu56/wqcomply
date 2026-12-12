@@ -1,0 +1,9 @@
+^data-raw$
+^submission$
+^figures$
+^results$
+^.*\.Rcheck$
+^\.Rbuildignore$
+^\.git$
+^\.gitignore$
+^build_logs$

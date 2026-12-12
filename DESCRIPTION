@@ -1,0 +1,35 @@
+Package: wqcomply
+Type: Package
+Title: Standard-Compliant Water Quality Classification with Misalignment
+    Diagnostics
+Version: 0.1.0
+Authors@R: c(
+    person("Bolin", "Liu", role = c("aut", "cre"),
+           email = "2021086000049@nynu.edu.cn",
+           comment = c(ORCID = "0009-0007-6616-6491")),
+    person("Zonghua", "Wang", role = "aut"),
+    person("Shaobo", "Liu", role = "aut"),
+    person("Yubo", "Tian", role = "aut"),
+    person("Chaowen", "Hu", role = "aut"),
+    person("Yuxiao", "Chen", role = "aut"),
+    person("Shiyong", "Li", role = "aut")
+    )
+Description: Assigns surface-water quality classes exactly as a regulatory
+    standard defines them - by a specified subset of parameters, with
+    water-body-type-specific thresholds and a worst-of-parameters
+    aggregation rule - and then quantifies how far that assignment shifts
+    when the monitoring record is incomplete or when a different standard is
+    applied. The package treats the class boundary as an object of study
+    rather than an assumption: given the same measurements, it reports which
+    parameter determined the class, how many class steps are lost when a
+    parameter is missing, and how two standards disagree on identical data.
+    Standards are supplied as plain data frames, so any jurisdiction's rule
+    can be used without changing code. Built-in tables reproduce the Chinese
+    national standard GB 3838-2002 with the evaluation rules of the 2011
+    ministry circular, and a US EPA numeric-criteria example.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Depends: R (>= 3.5.0)
+Imports: stats, utils
+NeedsCompilation: no
+LazyData: false
